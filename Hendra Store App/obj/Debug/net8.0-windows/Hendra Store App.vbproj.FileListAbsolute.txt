@@ -1,0 +1,44 @@
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.fmDashboard.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.fmLogin.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.fmSetting.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.Resources.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.vbproj.GenerateResource.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.GeneratedMSBuildEditorConfig.editorconfig
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.AssemblyInfoInputs.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.AssemblyInfo.vb
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.vbproj.CoreCompileInputs.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.exe
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.deps.json
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.runtimeconfig.json
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.pdb
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\refint\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.pdb
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.genruntimeconfig.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\ref\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.vbproj.AssemblyReference.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra S.0B20BF6B.Up2Date
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.dll.config
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.exe
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.dll.config
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.deps.json
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.runtimeconfig.json
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\bin\Debug\net8.0-windows\Hendra Store App.pdb
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.vbproj.AssemblyReference.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.fmDashboard.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.fmLogin.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.fmSetting.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra_Store_App.Resources.resources
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.vbproj.GenerateResource.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.GeneratedMSBuildEditorConfig.editorconfig
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.AssemblyInfoInputs.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.AssemblyInfo.vb
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.vbproj.CoreCompileInputs.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra S.0B20BF6B.Up2Date
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\refint\Hendra Store App.dll
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.pdb
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\Hendra Store App.genruntimeconfig.cache
+D:\GITHUB\Pemrograman Desktop\Hendra Store App\Hendra Store App\obj\Debug\net8.0-windows\ref\Hendra Store App.dll

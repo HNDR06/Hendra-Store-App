@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|d:\\github\\pemrograman desktop\\hendra store app\\hendra store app\\modulglobal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|solutionrelative:hendra store app\\modulglobal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|d:\\github\\pemrograman desktop\\hendra store app\\hendra store app\\modulstart.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|solutionrelative:hendra store app\\modulstart.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|d:\\github\\pemrograman desktop\\hendra store app\\hendra store app\\fmsetting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|solutionrelative:hendra store app\\fmsetting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|d:\\github\\pemrograman desktop\\hendra store app\\hendra store app\\fmdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|solutionrelative:hendra store app\\fmdashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|d:\\github\\pemrograman desktop\\hendra store app\\hendra store app\\fmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{CC8869B2-9B46-4291-8D4A-FFDC3680A3D0}|Hendra Store App\\Hendra Store App.vbproj|solutionrelative:hendra store app\\fmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModulStart.vb",
+              "DocumentMoniker": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\ModulStart.vb",
+              "RelativeDocumentMoniker": "Hendra Store App\\ModulStart.vb",
+              "ToolTip": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\ModulStart.vb",
+              "RelativeToolTip": "Hendra Store App\\ModulStart.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T23:12:21.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModulGlobal.vb",
+              "DocumentMoniker": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\ModulGlobal.vb",
+              "RelativeDocumentMoniker": "Hendra Store App\\ModulGlobal.vb",
+              "ToolTip": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\ModulGlobal.vb",
+              "RelativeToolTip": "Hendra Store App\\ModulGlobal.vb",
+              "ViewState": "AgIAACsAAAAAAAAAAAAhwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T23:12:19.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fmDashboard.vb [Design]",
+              "DocumentMoniker": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\fmDashboard.vb",
+              "RelativeDocumentMoniker": "Hendra Store App\\fmDashboard.vb",
+              "ToolTip": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\fmDashboard.vb [Design]",
+              "RelativeToolTip": "Hendra Store App\\fmDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T23:12:12.2Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fmLogin.vb [Design]",
+              "DocumentMoniker": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\fmLogin.vb",
+              "RelativeDocumentMoniker": "Hendra Store App\\fmLogin.vb",
+              "ToolTip": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\fmLogin.vb [Design]",
+              "RelativeToolTip": "Hendra Store App\\fmLogin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T23:12:08.05Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fmSetting.vb [Design]",
+              "DocumentMoniker": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\fmSetting.vb",
+              "RelativeDocumentMoniker": "Hendra Store App\\fmSetting.vb",
+              "ToolTip": "D:\\GITHUB\\Pemrograman Desktop\\Hendra Store App\\Hendra Store App\\fmSetting.vb [Design]",
+              "RelativeToolTip": "Hendra Store App\\fmSetting.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T23:08:13.199Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
